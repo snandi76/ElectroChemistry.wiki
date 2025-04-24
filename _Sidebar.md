@@ -1,0 +1,6 @@
+* [Home](home)
+* [Notes](Notes)
+  * [Day 1](Notes/Day1)
+  * [Day 2](Notes/Day2)
+  * [Day 3](Notes/Day3)
+  * [Day 4](Notes/Day4)
